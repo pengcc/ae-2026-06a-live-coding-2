@@ -91,8 +91,8 @@ Claude records your URLs here when ISSUE-2 is done:
 
 | Service | URL | Deployed with |
 | --- | --- | --- |
-| backend (`apps/api`) | _(filled in by ISSUE-2)_ | `gcloud run deploy` |
-| frontend (`apps/web`) | _(filled in by ISSUE-2)_ | `vercel --prod` |
+| backend (`apps/api`) | https://langgraph-api-705770058799.europe-west1.run.app | `gcloud run deploy` |
+| frontend (`apps/web`) | https://langgraph-chat-two.vercel.app | `vercel --prod` |
 
 ## Appendix A — what else should be on your machine
 
